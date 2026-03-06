@@ -1,0 +1,10 @@
+[package]
+name = "AgriChain"
+version = "1.0.0"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "mainnet" }
+AptosStdlib = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-stdlib/", rev = "mainnet" }
+
+[addresses]
+AgriChain ="f398394e968a1ed02de09ad0b7944758f384cb2c07c24f304e09840d8a376333"
